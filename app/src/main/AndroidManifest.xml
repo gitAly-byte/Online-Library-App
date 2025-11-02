@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Group1App"
+        tools:targetApi="31">
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ContactActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Cart"
+            android:exported="false" />
+        <activity
+            android:name=".Barbie"
+            android:exported="false" />
+        <activity
+            android:name=".NerfGun"
+            android:exported="false" />
+        <activity
+            android:name=".TeddyBear"
+            android:exported="false" />
+        <activity
+            android:name=".CarToy"
+            android:exported="false" />
+        <activity
+            android:name=".Necklace"
+            android:exported="false" />
+        <activity
+            android:name=".Headset"
+            android:exported="false" />
+        <activity
+            android:name=".Bracelet"
+            android:exported="false" />
+        <activity
+            android:name=".SmartWatch"
+            android:exported="false" />
+        <activity
+            android:name=".Croptop"
+            android:exported="false" />
+        <activity
+            android:name=".PoloShirt"
+            android:exported="false" />
+        <activity
+            android:name=".Tshirt"
+            android:exported="false" />
+        <activity
+            android:name=".Sweater"
+            android:exported="false" />
+        <activity
+            android:name=".Home"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
